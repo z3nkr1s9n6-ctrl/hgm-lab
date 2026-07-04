@@ -1,0 +1,7 @@
+estimator,target,pearson,n
+own_score,true_metaproductivity,0.5029,656
+pooled_cmp,true_metaproductivity,0.8730,659
+max_cmp,true_metaproductivity,0.8515,659
+own_score,empirical_cmp,0.3892,656
+pooled_cmp,empirical_cmp,0.9424,659
+max_cmp,empirical_cmp,0.9656,659
